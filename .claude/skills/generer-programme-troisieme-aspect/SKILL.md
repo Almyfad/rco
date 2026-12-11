@@ -38,3 +38,5 @@ Le PDF ne contient que ce qui se trouve dans les agendas (dates, heures, titres)
 - Les agendas 2e Aspect et 3e Aspect étaient **vides** (2024-2028) lors de la création : le PDF d'essai ne contient donc que CR, Week end de Ville et Service de Temple public. Aucun PDF de référence 2e/3e aspect n'a été trouvé : les couleurs violet / rouge brique sont un choix provisoire.
 - Nouvelle page automatique avec le même en-tête si la période dépasse une page.
 
+## Filigrane
+Une rose grise à contour doré (opacité 15 %, A4, `assets/rose-filigrane.png`) est dessinée automatiquement en fond de chaque page par le script. Ne pas la refaire à la main ; pour la désactiver, retirer le fichier de `assets/`.

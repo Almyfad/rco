@@ -35,3 +35,5 @@ Le PDF se fabrique avec `scripts/make_desservants_pdf.py` (mise en forme intégr
 ## Règles de mise en forme
 Couleurs : bleu Week end de Ville, or Conférence de Renouvellement, vert Service de Temple public, violet 2e Aspect, rouge brique 3e, bleu-vert 4e. Plusieurs personnes dans une cellule sont empilées ; la largeur s'ajuste aux noms. Ne jamais modifier un événement d'agenda sans accord.
 
+## Filigrane
+Une rose grise à contour doré (opacité 15 %, A4, `assets/rose-filigrane.png`) est dessinée automatiquement en fond de chaque page par le script. Ne pas la refaire à la main ; pour la désactiver, retirer le fichier de `assets/`.

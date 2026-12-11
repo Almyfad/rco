@@ -32,6 +32,8 @@ from reportlab.lib.colors import Color, black, white
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOGO = os.path.join(HERE, "..", "assets", "logo.png")
+FILIGRANE = os.path.join(HERE, "..", "assets", "rose-filigrane.png")   # rose en fond de page (15 %), A4 ; supprimer le fichier pour la désactiver
+FILIGRANE_DECALAGE = 45           # points : la rose est descendue d'environ 1,5 ligne
 FONTS = "/usr/share/fonts/truetype/"
 DJ = FONTS + "dejavu/DejaVuSans.ttf"
 def reg(name, path, fallback=DJ):
@@ -123,6 +125,7 @@ c.setTitle(data["title"]); c.setAuthor("Lectorium Rosicrucianum Guadeloupe")
 Y = lambda top: PH / S - top      # coordonnée « depuis le haut » (unités de référence) -> reportlab
 
 def start_page():
+    if os.path.exists(FILIGRANE): c.drawImage(FILIGRANE, 0, -FILIGRANE_DECALAGE, PW, PH, mask="auto")
     c.saveState(); c.translate(TX, 0); c.scale(S, S)
 def end_page():
     c.restoreState()

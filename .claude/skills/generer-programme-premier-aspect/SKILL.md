@@ -38,3 +38,5 @@ Le PDF est fait **directement** (jamais à partir du tableur ni d'un export) : *
 ## Points à vérifier avec l'utilisateur
 - Le programme du 1er aspect = Week end de Ville + Service de Temple public. Ne pas y mettre la Conférence de Renouvellement ni les 2e/3e aspects (autres skills).
 
+## Filigrane
+Une rose grise à contour doré (opacité 15 %, A4, `assets/rose-filigrane.png`) est dessinée automatiquement en fond de chaque page par le script. Ne pas la refaire à la main ; pour la désactiver, retirer le fichier de `assets/`.
